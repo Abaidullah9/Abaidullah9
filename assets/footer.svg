@@ -1,0 +1,28 @@
+<svg width="1200" height="90" viewBox="0 0 1200 90" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00C853" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="footerWave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#00C853" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 45 Q 300 10 600 45 T 1200 40 L 1200 90 L 0 90 Z" fill="url(#footerBg)">
+    <animate attributeName="d" dur="16s" repeatCount="indefinite"
+      values="M0 45 Q 300 10 600 45 T 1200 40 L 1200 90 L 0 90 Z;
+              M0 38 Q 300 68 600 32 T 1200 54 L 1200 90 L 0 90 Z;
+              M0 45 Q 300 10 600 45 T 1200 40 L 1200 90 L 0 90 Z"/>
+  </path>
+
+  <path d="M0 62 Q 350 35 700 62 T 1200 55 L 1200 90 L 0 90 Z" fill="url(#footerWave)">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+      values="M0 62 Q 350 35 700 62 T 1200 55 L 1200 90 L 0 90 Z;
+              M0 54 Q 350 78 700 48 T 1200 66 L 1200 90 L 0 90 Z;
+              M0 62 Q 350 35 700 62 T 1200 55 L 1200 90 L 0 90 Z"/>
+  </path>
+</svg>

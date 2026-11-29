@@ -1,0 +1,45 @@
+<svg width="820" height="44" viewBox="0 0 820 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering Roles and Focus Areas">
+  <defs>
+    <clipPath id="reveal1">
+      <rect x="0" y="0" width="820" height="44">
+        <animate attributeName="width" values="820;820;0;0;820" keyTimes="0;0.17;0.19;0.96;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal2">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.19;0.24;0.37;0.39;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal3">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.39;0.44;0.57;0.59;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal4">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.59;0.64;0.77;0.79;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal5">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.79;0.84;0.94;0.96;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#reveal1)">
+    <text x="410" y="27" text-anchor="middle" fill="#00C853" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="17" font-weight="700">Full-Stack &amp; Backend Engineer (TS · Node.js · PostgreSQL)</text>
+  </g>
+  <g clip-path="url(#reveal2)">
+    <text x="410" y="27" text-anchor="middle" fill="#00C853" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="17" font-weight="700">AI Engineering · MCP Servers · Multi-Agent RAG Pipelines</text>
+  </g>
+  <g clip-path="url(#reveal3)">
+    <text x="410" y="27" text-anchor="middle" fill="#00C853" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="17" font-weight="700">Compiler &amp; LaTeX Engine Lead @ Litho Publishing Ecosystem</text>
+  </g>
+  <g clip-path="url(#reveal4)">
+    <text x="410" y="27" text-anchor="middle" fill="#00C853" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="17" font-weight="700">Top Performer @ Pak Angels Generative AI (Silicon Valley)</text>
+  </g>
+  <g clip-path="url(#reveal5)">
+    <text x="410" y="27" text-anchor="middle" fill="#00C853" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="17" font-weight="700">Cross-Platform Systems Builder (Flutter · Next.js 16 · Docker)</text>
+  </g>
+</svg>
